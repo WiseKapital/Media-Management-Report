@@ -3,7 +3,7 @@
   "label": "November 2026",
   "date_range": {
     "start": "2026-11-01",
-    "end": "2026-11-27",
+    "end": "2026-11-30",
     "days": 30
   },
   "team_kpis": {
@@ -29,7 +29,7 @@
     "signups": {
       "kpi": 1000,
       "mtd": 466,
-      "rr": 518
+      "rr": 466
     },
     "cpr": {
       "kpi": 200,
@@ -38,13 +38,13 @@
     },
     "cpa": {
       "kpi": 250,
-      "mtd": 35,
-      "rr": 39
+      "mtd": 43,
+      "rr": 43
     },
-    "revenue": 5105.0,
+    "revenue": 5985.0,
     "budget": 1060.0,
-    "profit": 4045.0,
-    "roi": "1:4.82"
+    "profit": 4925.0,
+    "roi": "1:5.65"
   },
   "daily_series": [
     {
@@ -164,8 +164,8 @@
       "leads": 0,
       "signups": 0,
       "cpr": 0.0,
-      "users": 0,
-      "rev": 0,
+      "users": 8,
+      "rev": 880,
       "budget": 0
     }
   ],
@@ -174,15 +174,15 @@
       "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 251,
-      "sigRr": 279,
+      "sigMtd": 229,
+      "sigRr": 229,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 23,
-      "cpaRr": 26,
-      "rev": 3315.0,
+      "cpaMtd": 30,
+      "cpaRr": 30,
+      "rev": 4445.0,
       "budget": 750,
-      "profit": 2565.0,
+      "profit": 3695.0,
       "status": "working-well"
     },
     {
@@ -190,7 +190,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 62,
-      "sigRr": 69,
+      "sigRr": 62,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 1,
@@ -204,23 +204,23 @@
       "name": "WDG",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 48,
-      "sigRr": 53,
+      "sigMtd": 52,
+      "sigRr": 52,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 4,
-      "cpaRr": 4,
-      "rev": 520.0,
+      "cpaMtd": 5,
+      "cpaRr": 5,
+      "rev": 650.0,
       "budget": 80,
-      "profit": 440.0,
+      "profit": 570.0,
       "status": "working-well"
     },
     {
       "name": "VENE",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 20,
-      "sigRr": 22,
+      "sigMtd": 28,
+      "sigRr": 28,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 1,
@@ -234,8 +234,8 @@
       "name": "LUM",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 15,
-      "sigRr": 17,
+      "sigMtd": 16,
+      "sigRr": 16,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -250,7 +250,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 14,
-      "sigRr": 16,
+      "sigRr": 14,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 3,
@@ -264,8 +264,8 @@
       "name": "AWP",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 13,
-      "sigRr": 14,
+      "sigMtd": 19,
+      "sigRr": 19,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -279,8 +279,8 @@
       "name": "FZY",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 11,
-      "sigRr": 12,
+      "sigMtd": 15,
+      "sigRr": 15,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 3,
@@ -294,8 +294,8 @@
       "name": "SDI",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 7,
-      "sigRr": 8,
+      "sigMtd": 6,
+      "sigRr": 6,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -310,7 +310,7 @@
       "cplMtd": 3,
       "cplRr": 3,
       "sigMtd": 7,
-      "sigRr": 8,
+      "sigRr": 7,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -325,7 +325,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 5,
-      "sigRr": 6,
+      "sigRr": 5,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -351,7 +351,7 @@
       "status": "neutral"
     },
     {
-      "name": "TRT",
+      "name": "【entity-TRT¦canonical_name=TRT】",
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 3,
@@ -540,12 +540,12 @@
     {
       "advertiser": "BASHER AGENCY",
       "brand": "Fortuneplay",
-      "signups": 32,
-      "ftd": 4,
-      "revenue": 520.0,
+      "signups": 35,
+      "ftd": 5,
+      "revenue": 650.0,
       "budget": 80.0,
-      "profit": 440.0,
-      "media_partners": "LUM (11 SignUps) | SDI (5 SignUps) | WDG (16 SignUps, 4 Ftd, $520.00)"
+      "profit": 570.0,
+      "media_partners": "LUM (12 SignUps) | SDI (4 SignUps) | WDG (19 SignUps, 5 Ftd, $650.00)"
     },
     {
       "advertiser": "BASHER AGENCY",
@@ -560,22 +560,22 @@
     {
       "advertiser": "BASHER AGENCY",
       "brand": "LavishLuck Sweepstakes Casino",
-      "signups": 41,
+      "signups": 37,
       "ftd": 0,
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "CSH (28 SignUps) | WIZ (13 SignUps)"
+      "media_partners": "CSH (28 SignUps) | WIZ (9 SignUps)"
     },
     {
       "advertiser": "BASHER AGENCY",
       "brand": "Spin Grande",
-      "signups": 15,
+      "signups": 16,
       "ftd": 0,
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "LUM (4 SignUps) | SDI (1 SignUps) | WDG (10 SignUps)"
+      "media_partners": "LUM (4 SignUps) | SDI (1 SignUps) | WDG (11 SignUps)"
     },
     {
       "advertiser": "BASHER AGENCY",
@@ -590,22 +590,22 @@
     {
       "advertiser": "CHANCED",
       "brand": "Chanced",
-      "signups": 49,
+      "signups": 50,
       "ftd": 3,
       "revenue": 450.0,
       "budget": 0.0,
       "profit": 450.0,
-      "media_partners": "ADM (3 SignUps, 1 Ftd, $150.00) | CHA (1 SignUps) | CSH (24 SignUps, 1 Ftd, $150.00) | EMO (1 SignUps) | FZY (2 SignUps) | WIZ (18 SignUps, 1 Ftd, $150.00)"
+      "media_partners": "ADM (3 SignUps, 1 Ftd, $150.00) | CHA (1 SignUps) | CSH (24 SignUps, 1 Ftd, $150.00) | EMO (1 SignUps) | FZY (3 SignUps) | WIZ (18 SignUps, 1 Ftd, $150.00)"
     },
     {
       "advertiser": "CHANCED",
       "brand": "Punt",
-      "signups": 10,
+      "signups": 11,
       "ftd": 1,
       "revenue": 150.0,
       "budget": 0.0,
       "profit": 150.0,
-      "media_partners": "FZY (3 SignUps, 1 Ftd, $150.00) | TRT (3 SignUps) | WIZ (4 SignUps)"
+      "media_partners": "FZY (4 SignUps, 1 Ftd, $150.00) | 【entity-TRT¦canonical_name=TRT】 (3 SignUps) | WIZ (4 SignUps)"
     },
     {
       "advertiser": "COINSROYALE",
@@ -650,37 +650,37 @@
     {
       "advertiser": "Eskhol Real_LoneS",
       "brand": "Real Prize(Eskhol)",
-      "signups": 0,
-      "ftd": 0,
-      "revenue": 0.0,
+      "signups": 5,
+      "ftd": 2,
+      "revenue": 380.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "-"
+      "media_partners": "WIZ (5 SignUps, 2 Ftd, $380.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
       "brand": "Rolling Riches",
-      "signups": 83,
-      "ftd": 11,
-      "revenue": 1650.0,
+      "signups": 58,
+      "ftd": 13,
+      "revenue": 1950.0,
       "budget": 600.0,
-      "profit": 1050.0,
-      "media_partners": "FZY (1 SignUps, 1 Ftd, $150.00) | WIZ (82 SignUps, 10 Ftd, $1,500.00)"
+      "profit": 1350.0,
+      "media_partners": "FZY (1 SignUps, 1 Ftd, $150.00) | WIZ (57 SignUps, 12 Ftd, $1,800.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
       "brand": "CardCrush",
-      "signups": 13,
+      "signups": 15,
       "ftd": 2,
       "revenue": 220.0,
       "budget": 0.0,
       "profit": 220.0,
-      "media_partners": "ADM (1 SignUps) | WIZ (12 SignUps, 2 Ftd, $220.00)"
+      "media_partners": "ADM (1 SignUps) | FZY (2 SignUps) | WIZ (12 SignUps, 2 Ftd, $220.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
       "brand": "Pulsz SEO",
-      "signups": 24,
+      "signups": 30,
       "ftd": 1,
       "revenue": 200.0,
       "budget": 0.0,
@@ -699,13 +699,13 @@
     },
     {
       "advertiser": "GAMETIME DIGITAL",
-      "brand": "The Boss",
-      "signups": 23,
+      "brand": "【entity-The Boss¦canonical_name=The Boss】",
+      "signups": 31,
       "ftd": 1,
       "revenue": 170.0,
       "budget": 0.0,
       "profit": 170.0,
-      "media_partners": "AWP (1 SignUps) | FST (2 SignUps) | VENE (20 SignUps, 1 Ftd, $170.00)"
+      "media_partners": "AWP (1 SignUps) | FST (2 SignUps) | VENE (28 SignUps, 1 Ftd, $170.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
@@ -980,20 +980,20 @@
     {
       "advertiser": "SWEEPDREAMS",
       "brand": "Big Pirates",
-      "signups": 89,
-      "ftd": 7,
+      "signups": 91,
+      "ftd": 10,
       "revenue": 1050.0,
       "budget": 0.0,
       "profit": 1050.0,
-      "media_partners": "ADM (2 SignUps, 2 Ftd, $300.00) | CHA (5 SignUps) | REP (2 SignUps) | WIZ (80 SignUps, 5 Ftd, $750.00)"
+      "media_partners": "ADM (2 SignUps, 2 Ftd, $300.00) | CHA (5 SignUps) | REP (2 SignUps) | WIZ (82 SignUps, 8 Ftd, $1200)"
     }
   ],
   "advertisers_brands_totals": {
     "signups": 466,
-    "ftd": 35,
-    "revenue": 5105.0,
+    "ftd": 43,
+    "revenue": 5985.0,
     "budget": 1060.0,
-    "profit": 4045.0
+    "profit": 4925.0
   },
   "inactive_partners": [
     "FXM",
