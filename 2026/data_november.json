@@ -665,7 +665,7 @@
       "revenue": 1950.0,
       "budget": 600.0,
       "profit": 1350.0,
-      "media_partners": "FZY (1 SignUps, 1 Ftd, $150.00) | WIZ (27 SignUps, 12 Ftd, $1,800.00)"
+      "media_partners": "FZY (1 SignUps, 1 Ftd, $150.00) | WIZ (84 SignUps, 12 Ftd, $1,800.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
@@ -685,7 +685,7 @@
       "revenue": 200.0,
       "budget": 0.0,
       "profit": 200.0,
-      "media_partners": "CSH (10 SignUps) | FZY (1 SignUps, 1 Ftd, $200.00) | WIZ (2 SignUps)"
+      "media_partners": "AWP (17 SignUps) | CSH (10 SignUps) | FZY (1 SignUps, 1 Ftd, $200.00) | WIZ (2 SignUps)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
@@ -699,7 +699,7 @@
     },
     {
       "advertiser": "GAMETIME DIGITAL",
-      "brand": "【entity-The Boss¦canonical_name=The Boss】",
+      "brand": "The\u0020Boss",
       "signups": 31,
       "ftd": 1,
       "revenue": 170.0,
@@ -875,7 +875,7 @@
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "-"
+      "media_partners": "AWP (1 SignUps)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
