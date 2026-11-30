@@ -28,8 +28,8 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 563,
-      "rr": 563
+      "mtd": 536,
+      "rr": 536
     },
     "cpr": {
       "kpi": 200,
@@ -162,7 +162,7 @@
       "label": "Nov 30",
       "period": "28-30",
       "leads": 0,
-      "signups": 97,
+      "signups": 70,
       "cpr": 0.0,
       "users": 10,
       "rev": 1230,
@@ -174,8 +174,8 @@
       "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 329,
-      "sigRr": 329,
+      "sigMtd": 299,
+      "sigRr": 299,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 32,
@@ -660,12 +660,12 @@
     {
       "advertiser": "GAMETIME DIGITAL",
       "brand": "Rolling Riches",
-      "signups": 115,
+      "signups": 85,
       "ftd": 13,
       "revenue": 1950.0,
       "budget": 600.0,
       "profit": 1350.0,
-      "media_partners": "FZY (1 SignUps, 1 Ftd, $150.00) | WIZ (57 SignUps, 12 Ftd, $1,800.00)"
+      "media_partners": "FZY (1 SignUps, 1 Ftd, $150.00) | WIZ (27 SignUps, 12 Ftd, $1,800.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
@@ -699,7 +699,7 @@
     },
     {
       "advertiser": "GAMETIME DIGITAL",
-      "brand": "The Boss",
+      "brand": "【entity-The Boss¦canonical_name=The Boss】",
       "signups": 31,
       "ftd": 1,
       "revenue": 170.0,
@@ -929,7 +929,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": "【entity-MOLOTOV¦canonical_name=MOLOTOV】",
+      "brand": "MOLOTOV",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -1009,7 +1009,7 @@
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 563,
+    "signups": 536,
     "ftd": 45,
     "revenue": 6335.0,
     "budget": 1060.0,
