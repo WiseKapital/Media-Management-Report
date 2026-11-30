@@ -28,8 +28,8 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 478,
-      "rr": 478
+      "mtd": 509,
+      "rr": 509
     },
     "cpr": {
       "kpi": 200,
@@ -38,13 +38,13 @@
     },
     "cpa": {
       "kpi": 250,
-      "mtd": 44,
-      "rr": 44
+      "mtd": 45,
+      "rr": 45
     },
-    "revenue": 6135.0,
+    "revenue": 6335.0,
     "budget": 1060.0,
-    "profit": 5075.0,
-    "roi": "1:5.79"
+    "profit": 5275.0,
+    "roi": "1:5.98"
   },
   "daily_series": [
     {
@@ -162,10 +162,10 @@
       "label": "Nov 30",
       "period": "28-30",
       "leads": 0,
-      "signups": 12,
+      "signups": 43,
       "cpr": 0.0,
-      "users": 9,
-      "rev": 1030,
+      "users": 10,
+      "rev": 1230,
       "budget": 0
     }
   ],
@@ -174,15 +174,15 @@
       "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 241,
-      "sigRr": 241,
+      "sigMtd": 272,
+      "sigRr": 272,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 31,
-      "cpaRr": 31,
-      "rev": 4595.0,
+      "cpaMtd": 32,
+      "cpaRr": 32,
+      "rev": 4795.0,
       "budget": 750,
-      "profit": 3845.0,
+      "profit": 4045.0,
       "status": "working-well"
     },
     {
@@ -699,7 +699,7 @@
     },
     {
       "advertiser": "GAMETIME DIGITAL",
-      "brand": "【entity-The Boss¦canonical_name=The Boss】",
+      "brand": "The Boss",
       "signups": 31,
       "ftd": 1,
       "revenue": 170.0,
@@ -929,7 +929,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": "MOLOTOV",
+      "brand": "【entity-MOLOTOV¦canonical_name=MOLOTOV】",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -996,14 +996,24 @@
       "budget": 0.0,
       "profit": 0.0,
       "media_partners": "WIZ (12 SignUps, 1 Ftd, $150.00)"
+    },
+    {
+      "advertiser": "PULSZ",
+      "brand": "Pulsz",
+      "signups": 31,
+      "ftd": 1,
+      "revenue": 200.0,
+      "budget": 0.0,
+      "profit": 0.0,
+      "media_partners": "WIZ (31 SignUps, 1 Ftd, $200.00)"
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 478,
-    "ftd": 44,
-    "revenue": 6135.0,
+    "signups": 509,
+    "ftd": 45,
+    "revenue": 6335.0,
     "budget": 1060.0,
-    "profit": 5075.0
+    "profit": 5275.0
   },
   "inactive_partners": [
     "FXM",
