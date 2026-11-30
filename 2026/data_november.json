@@ -28,8 +28,8 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 466,
-      "rr": 466
+      "mtd": 478,
+      "rr": 478
     },
     "cpr": {
       "kpi": 200,
@@ -38,13 +38,13 @@
     },
     "cpa": {
       "kpi": 250,
-      "mtd": 43,
-      "rr": 43
+      "mtd": 44,
+      "rr": 44
     },
-    "revenue": 5985.0,
+    "revenue": 6135.0,
     "budget": 1060.0,
-    "profit": 4925.0,
-    "roi": "1:5.65"
+    "profit": 5075.0,
+    "roi": "1:5.79"
   },
   "daily_series": [
     {
@@ -162,10 +162,10 @@
       "label": "Nov 30",
       "period": "28-30",
       "leads": 0,
-      "signups": 0,
+      "signups": 12,
       "cpr": 0.0,
-      "users": 8,
-      "rev": 880,
+      "users": 9,
+      "rev": 1030,
       "budget": 0
     }
   ],
@@ -174,15 +174,15 @@
       "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 229,
-      "sigRr": 229,
+      "sigMtd": 241,
+      "sigRr": 241,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 30,
-      "cpaRr": 30,
-      "rev": 4445.0,
+      "cpaMtd": 31,
+      "cpaRr": 31,
+      "rev": 4595.0,
       "budget": 750,
-      "profit": 3695.0,
+      "profit": 3845.0,
       "status": "working-well"
     },
     {
@@ -351,7 +351,7 @@
       "status": "neutral"
     },
     {
-      "name": "【entity-TRT¦canonical_name=TRT】",
+      "name": "TRT",
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 3,
@@ -605,7 +605,7 @@
       "revenue": 150.0,
       "budget": 0.0,
       "profit": 150.0,
-      "media_partners": "FZY (4 SignUps, 1 Ftd, $150.00) | 【entity-TRT¦canonical_name=TRT】 (3 SignUps) | WIZ (4 SignUps)"
+      "media_partners": "FZY (4 SignUps, 1 Ftd, $150.00) | TRT (3 SignUps) | WIZ (4 SignUps)"
     },
     {
       "advertiser": "COINSROYALE",
@@ -986,14 +986,24 @@
       "budget": 0.0,
       "profit": 1050.0,
       "media_partners": "ADM (2 SignUps, 2 Ftd, $300.00) | CHA (5 SignUps) | REP (2 SignUps) | WIZ (82 SignUps, 8 Ftd, $1200)"
+    },
+    {
+      "advertiser": "KIICKR",
+      "brand": "Zonko",
+      "signups": 12,
+      "ftd": 1,
+      "revenue": 150.0,
+      "budget": 0.0,
+      "profit": 0.0,
+      "media_partners": "WIZ (12 SignUps, 1 Ftd, $150.00)"
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 466,
-    "ftd": 43,
-    "revenue": 5985.0,
+    "signups": 478,
+    "ftd": 44,
+    "revenue": 6135.0,
     "budget": 1060.0,
-    "profit": 4925.0
+    "profit": 5075.0
   },
   "inactive_partners": [
     "FXM",
