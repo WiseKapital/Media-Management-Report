@@ -28,8 +28,8 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 509,
-      "rr": 509
+      "mtd": 563,
+      "rr": 563
     },
     "cpr": {
       "kpi": 200,
@@ -162,7 +162,7 @@
       "label": "Nov 30",
       "period": "28-30",
       "leads": 0,
-      "signups": 43,
+      "signups": 97,
       "cpr": 0.0,
       "users": 10,
       "rev": 1230,
@@ -174,8 +174,8 @@
       "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 272,
-      "sigRr": 272,
+      "sigMtd": 329,
+      "sigRr": 329,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 32,
@@ -660,7 +660,7 @@
     {
       "advertiser": "GAMETIME DIGITAL",
       "brand": "Rolling Riches",
-      "signups": 58,
+      "signups": 115,
       "ftd": 13,
       "revenue": 1950.0,
       "budget": 600.0,
@@ -1009,7 +1009,7 @@
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 509,
+    "signups": 563,
     "ftd": 45,
     "revenue": 6335.0,
     "budget": 1060.0,
