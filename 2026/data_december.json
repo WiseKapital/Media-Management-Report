@@ -270,6 +270,21 @@
       "budget": 0,
       "profit": 0,
       "status": "working-well"
+    },
+    {
+      "name": "SPI",
+      "cplMtd": 0,
+      "cplRr": 0,
+      "sigMtd": 0,
+      "sigRr": 0,
+      "cprMtd": 7.0,
+      "cprRr": 108.5,
+      "cpaMtd": 0,
+      "cpaRr": 0,
+      "rev": 0,
+      "budget": 7,
+      "profit": -7,
+      "status": "neutral"
     }
   ],
   "advertisers_brands": [
