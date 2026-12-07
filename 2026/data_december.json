@@ -38,13 +38,13 @@
     },
     "cpa": {
       "kpi": 250,
-      "mtd": 4,
+      "mtd": 3,
       "rr": 17
     },
-    "revenue": 610.0,
+    "revenue": 410.0,
     "budget": 171.0,
     "profit": 439.0,
-    "roi": "1:3.57"
+    "roi": "1:2.40"
   },
   "daily_series": [
     {
@@ -87,8 +87,8 @@
       "leads": 0,
       "signups": 25,
       "cpr": 21.0,
-      "users": 1,
-      "rev": 200,
+      "users": 0,
+      "rev": 0,
       "budget": 7
     },
     {
@@ -189,11 +189,11 @@
       "sigRr": 177,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 2,
+      "cpaMtd": 1,
       "cpaRr": 9,
-      "rev": 340.0,
+      "rev": 140.0,
       "budget": 0,
-      "profit": 340.0,
+      "profit": 140.0,
       "status": "working-well"
     },
     {
@@ -502,11 +502,11 @@
       "advertiser": "CardCrush",
       "brand": "cardcrush_direct",
       "signups": 20,
-      "ftd": 1,
-      "revenue": 200.0,
+      "ftd": 0,
+      "revenue": 0.0,
       "budget": 0.0,
       "profit": 200.0,
-      "media_partners": "CHA (1 SignUps) | CSH (18 SignUps, 1 Ftd, $200.00) | MOD (1 SignUps)"
+      "media_partners": "CHA (1 SignUps) | CSH (18 SignUps) | MOD (1 SignUps)"
     },
     {
       "advertiser": "Eskhol Real_LoneS",
@@ -630,7 +630,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": " 【entity-MOLOTOV¦canonical_name=MOLOTOV】",
+      "brand": "MOLOTOV",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -681,34 +681,10 @@
   ],
   "advertisers_brands_totals": {
     "signups": 74,
-    "ftd": 4,
-    "revenue": 610.0,
+    "ftd": 3,
+    "revenue": 410.0,
     "budget": 171.0,
     "profit": 439.0
-  },
-  "insights_table": {
-    "columns": [
-      "Main takeaways",
-      "Propose action items"
-    ],
-    "rows": [
-      {
-        "main_takeaways": "CSH is the main driver with 40 signups, 2 FTD and $340 profit at $0 cost, more than half of total volume and most of the profit.",
-        "propose_action_items": "Give more budget to CSH and push more volume on cardcrush_direct and LavishLuck Sweepstakes, where it already converts."
-      },
-      {
-        "main_takeaways": "SIGB is the most efficient partner with 5 signups, 1 FTD and $120 profit at $0 cost, converting well on LuckyBunny.",
-        "propose_action_items": "Scale SIGB on the same brands and test a small budget to see if it keeps the same efficiency."
-      },
-      {
-        "main_takeaways": "WIZ is breakeven with $150 revenue for $150 budget and 1 FTD, it brings volume but no profit yet.",
-        "propose_action_items": "Hold WIZ at $150, do not scale yet, and optimize Rolling Riches and spinblitz before adding more spend."
-      },
-      {
-        "main_takeaways": "SPI spends $21 for 5 signups and 0 FTD, with a high CPR of 21.0 and no revenue so far.",
-        "propose_action_items": "Pause SPI if it gets no FTD in the next days and move that budget to CSH or SIGB."
-      }
-    ]
   },
   "inactive_partners": [
     "FXM",
