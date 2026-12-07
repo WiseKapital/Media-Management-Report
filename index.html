@@ -530,7 +530,7 @@
         coveredMonths.forEach(({ data }) => {
           const ins = data?.insights, ml = coveredMonths.length > 1 ? (data.label || data.month) : null;
           (Array.isArray(ins) ? ins : ins ? [ins] : []).forEach(x => {
-            if (x && typeof x === 'object' && (x.main_takeaways || x.top_performers || x.risks_to_watch || x.proposed_action_items || x.propose_action_items)) multiInsights.push({ ...x, _monthLabel: ml });
+            if (x && typeof x === 'object' && (x.main_takeaways || x.proposed_action_items || x.propose_action_items)) multiInsights.push({ ...x, _monthLabel: ml });
           });
         });
         renderMainTakeaways(multiInsights);
@@ -807,17 +807,12 @@
     function renderMainTakeaways(insights) {
       const tbody = document.getElementById('mainTakeawaysBody'); if (!tbody) return;
       const rows = (Array.isArray(insights) ? insights : (insights && typeof insights === 'object' ? [insights] : []))
-        .filter(x => x && (x.main_takeaways || x.top_performers || x.risks_to_watch || x.proposed_action_items || x.propose_action_items));
+        .filter(x => x && (x.main_takeaways || x.proposed_action_items || x.propose_action_items));
       if (!rows.length) { tbody.innerHTML = '<tr><td colspan="2" class="py-3 px-3 text-center text-slate-400 font-bold">No takeaways available</td></tr>'; return; }
       tbody.innerHTML = rows.map(item => {
         const act = item.proposed_action_items || item.propose_action_items;
         const badge = item._monthLabel ? `<span class="inline-block text-[10px] font-black uppercase text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded mr-1.5">${escapeHtml(item._monthLabel)}</span>` : '';
-        const parts = [];
-        if (item.main_takeaways) parts.push(`<div>${badge}${escapeHtml(item.main_takeaways)}</div>`);
-        else if (badge) parts.push(`<div>${badge}</div>`);
-        if (item.top_performers) parts.push(`<div><span class="font-black text-emerald-700">Top Performers:</span> ${escapeHtml(item.top_performers)}</div>`);
-        if (item.risks_to_watch) parts.push(`<div><span class="font-black text-amber-700">Risks to Watch:</span> ${escapeHtml(item.risks_to_watch)}</div>`);
-        return `<tr class="hover:bg-slate-50 align-top"><td class="py-2.5 px-3 text-slate-700 leading-relaxed space-y-1.5">${parts.length ? parts.join('') : '—'}</td><td class="py-2.5 px-3 text-slate-700 leading-relaxed whitespace-pre-line">${act ? escapeHtml(act) : '—'}</td></tr>`;
+        return `<tr class="hover:bg-slate-50 align-top"><td class="py-2.5 px-3 text-slate-700 leading-relaxed whitespace-pre-line">${badge}${item.main_takeaways ? escapeHtml(item.main_takeaways) : '—'}</td><td class="py-2.5 px-3 text-slate-700 leading-relaxed whitespace-pre-line">${act ? escapeHtml(act) : '—'}</td></tr>`;
       }).join('');
     }
 
