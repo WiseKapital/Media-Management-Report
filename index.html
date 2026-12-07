@@ -153,10 +153,10 @@
       </div>
       <div class="overflow-x-auto">
         <table class="w-full text-xs table-grid">
-          <thead>
+          <thead id="mainTakeawaysHead">
             <tr class="bg-slate-100 text-slate-700 font-extrabold">
-              <th class="py-2 px-3 text-left w-1/2">Main takeaways</th>
-              <th class="py-2 px-3 text-left w-1/2">Propose action items</th>
+              <th class="py-2 px-3 text-left">Main takeaways</th>
+              <th class="py-2 px-3 text-left">Propose action items</th>
             </tr>
           </thead>
           <tbody id="mainTakeawaysBody" class="font-semibold divide-y divide-slate-200 text-slate-700">
@@ -421,7 +421,7 @@
         const br = isFull ? { sRatio: 1, uRatio: 1, bRatio: 1, rRatio: 1 } : { sRatio, uRatio, bRatio, rRatio };
         renderBrandsSummary(data.advertisers_brands || [], br);
         renderPublisherBreakdown(data.advertisers_brands || [], br);
-        renderMainTakeaways(data.insights);
+        renderMainTakeaways(data.insights_table || data.insights);
         renderInactive(data.inactive_partners);
       } catch (err) { console.error("Error en renderPeriod:", err); }
     }
@@ -526,14 +526,20 @@
         renderBrandsSummary(multiBrands);
         renderPublisherBreakdown(multiBrands);
 
-        const multiInsights = [];
+        let multiCols = null;
+        const multiRows = [];
         coveredMonths.forEach(({ data }) => {
-          const ins = data?.insights, ml = coveredMonths.length > 1 ? (data.label || data.month) : null;
-          (Array.isArray(ins) ? ins : ins ? [ins] : []).forEach(x => {
-            if (x && typeof x === 'object' && (x.main_takeaways || x.proposed_action_items || x.propose_action_items)) multiInsights.push({ ...x, _monthLabel: ml });
-          });
+          const ml = coveredMonths.length > 1 ? (data.label || data.month) : null;
+          if (data?.insights_table?.rows?.length) {
+            if (!multiCols && Array.isArray(data.insights_table.columns)) multiCols = data.insights_table.columns;
+            data.insights_table.rows.forEach(r => multiRows.push({ ...r, _monthLabel: ml }));
+          } else if (data?.insights) {
+            (Array.isArray(data.insights) ? data.insights : [data.insights]).forEach(x => {
+              if (x && typeof x === 'object' && (x.main_takeaways || x.proposed_action_items || x.propose_action_items)) multiRows.push({ ...x, _monthLabel: ml });
+            });
+          }
         });
-        renderMainTakeaways(multiInsights);
+        renderMainTakeaways(multiCols ? { columns: multiCols, rows: multiRows } : multiRows);
         renderInactive(coveredMonths[coveredMonths.length - 1]?.data?.inactive_partners || []);
       } catch (err) { console.error("Error en renderMultiMonth:", err); }
     }
@@ -804,16 +810,29 @@
       ['cpa','cpr','cpl'].forEach(updateSortIcons);
     }
 
-    function renderMainTakeaways(insights) {
-      const tbody = document.getElementById('mainTakeawaysBody'); if (!tbody) return;
-      const rows = (Array.isArray(insights) ? insights : (insights && typeof insights === 'object' ? [insights] : []))
-        .filter(x => x && (x.main_takeaways || x.proposed_action_items || x.propose_action_items));
-      if (!rows.length) { tbody.innerHTML = '<tr><td colspan="2" class="py-3 px-3 text-center text-slate-400 font-bold">No takeaways available</td></tr>'; return; }
-      tbody.innerHTML = rows.map(item => {
-        const act = item.proposed_action_items || item.propose_action_items;
-        const badge = item._monthLabel ? `<span class="inline-block text-[10px] font-black uppercase text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded mr-1.5">${escapeHtml(item._monthLabel)}</span>` : '';
-        return `<tr class="hover:bg-slate-50 align-top"><td class="py-2.5 px-3 text-slate-700 leading-relaxed whitespace-pre-line">${badge}${item.main_takeaways ? escapeHtml(item.main_takeaways) : '—'}</td><td class="py-2.5 px-3 text-slate-700 leading-relaxed whitespace-pre-line">${act ? escapeHtml(act) : '—'}</td></tr>`;
-      }).join('');
+    function renderMainTakeaways(src) {
+      const thead = document.getElementById('mainTakeawaysHead'), tbody = document.getElementById('mainTakeawaysBody');
+      if (!tbody) return;
+      let cols = ['Main takeaways', 'Propose action items'], rows = [];
+      if (src && !Array.isArray(src) && Array.isArray(src.rows)) {
+        if (Array.isArray(src.columns) && src.columns.length) cols = src.columns;
+        rows = src.rows.filter(r => r && typeof r === 'object');
+      } else {
+        rows = (Array.isArray(src) ? src : (src && typeof src === 'object' ? [src] : []))
+          .filter(x => x && (x.main_takeaways || x.proposed_action_items || x.propose_action_items));
+      }
+      if (thead) thead.innerHTML = `<tr class="bg-slate-100 text-slate-700 font-extrabold">${cols.map(c => `<th class="py-2 px-3 text-left">${escapeHtml(c)}</th>`).join('')}</tr>`;
+      if (!rows.length) {
+        tbody.innerHTML = `<tr><td colspan="${cols.length}" class="py-3 px-3 text-center text-slate-400 font-bold">No takeaways available</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = rows.map(item => `<tr class="hover:bg-slate-50 align-top">${cols.map((c, idx) => {
+        const k = c.toLowerCase().trim().replace(/\s+/g, '_');
+        const val = item[k] ?? (k === 'propose_action_items' ? item.proposed_action_items : k === 'proposed_action_items' ? item.propose_action_items : '');
+        const badge = (idx === 0 && item._monthLabel) ? `<span class="inline-block text-[10px] font-black uppercase text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded mr-1.5">${escapeHtml(item._monthLabel)}</span>` : '';
+        const cls = (cols.length > 2 && idx === 0) ? 'font-black text-slate-900 whitespace-nowrap' : 'text-slate-700 leading-relaxed whitespace-pre-line';
+        return `<td class="py-2.5 px-3 ${cls}">${badge}${val ? escapeHtml(val) : '—'}</td>`;
+      }).join('')}</tr>`).join('');
     }
 
     function renderInactive(list) {
