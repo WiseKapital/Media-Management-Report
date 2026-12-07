@@ -630,7 +630,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": " MOLOTOV",
+      "brand": " 【entity-MOLOTOV¦canonical_name=MOLOTOV】",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -688,35 +688,25 @@
   },
   "insights_table": {
     "columns": [
-      "Partner",
       "Main takeaways",
-      "Propose action items",
-      "Budget move"
+      "Propose action items"
     ],
     "rows": [
       {
-        "partner": "CSH",
-        "main_takeaways": "Top volume: 40 signups, 2 FTD, $340 profit at $0 cost.",
-        "propose_action_items": "Scale CSH, keep as main driver.",
-        "budget_move": "Assign more budget to CSH."
+        "main_takeaways": "CSH is the main driver with 40 signups, 2 FTD and $340 profit at $0 cost, more than half of total volume and most of the profit.",
+        "propose_action_items": "Give more budget to CSH and push more volume on cardcrush_direct and LavishLuck Sweepstakes, where it already converts."
       },
       {
-        "partner": "SIGB",
-        "main_takeaways": "Most efficient: 5 signups, 1 FTD, $120 profit at $0 cost.",
-        "propose_action_items": "Scale SIGB on same brands.",
-        "budget_move": "Test small budget for SIGB."
+        "main_takeaways": "SIGB is the most efficient partner with 5 signups, 1 FTD and $120 profit at $0 cost, converting well on LuckyBunny.",
+        "propose_action_items": "Scale SIGB on the same brands and test a small budget to see if it keeps the same efficiency."
       },
       {
-        "partner": "WIZ",
-        "main_takeaways": "Breakeven: $150 revenue for $150 budget, 1 FTD.",
-        "propose_action_items": "Hold and optimize, do not scale yet.",
-        "budget_move": "Hold budget at $150."
+        "main_takeaways": "WIZ is breakeven with $150 revenue for $150 budget and 1 FTD, it brings volume but no profit yet.",
+        "propose_action_items": "Hold WIZ at $150, do not scale yet, and optimize Rolling Riches and spinblitz before adding more spend."
       },
       {
-        "partner": "SPI",
-        "main_takeaways": "Cost without return: $21 spend, 5 signups, 0 FTD.",
-        "propose_action_items": "Pause if no FTD soon.",
-        "budget_move": "Pause / cut budget."
+        "main_takeaways": "SPI spends $21 for 5 signups and 0 FTD, with a high CPR of 21.0 and no revenue so far.",
+        "propose_action_items": "Pause SPI if it gets no FTD in the next days and move that budget to CSH or SIGB."
       }
     ]
   },
