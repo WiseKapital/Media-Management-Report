@@ -630,7 +630,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": "【entity-MOLOTOV¦canonical_name=MOLOTOV】",
+      "brand": " MOLOTOV",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -686,11 +686,39 @@
     "budget": 171.0,
     "profit": 439.0
   },
-  "insights": {
-    "main_takeaways": "CSH drives 54% of signups and $340 profit at $0 cost. Profit is $439 on $171 spend.",
-    "top_performers": "CSH: 40 signups, 2 FTD. SIGB: 5 signups, 1 FTD, $120 profit at $0 cost.",
-    "risks_to_watch": "WIZ is breakeven: $150 cost for $150 revenue. SPI spends $21 with 0 FTD.",
-    "proposed_action_items": "Scale CSH and SIGB with more budget. Hold WIZ at $150. Pause SPI if no FTD soon."
+  "insights_table": {
+    "columns": [
+      "Partner",
+      "Main takeaways",
+      "Propose action items",
+      "Budget move"
+    ],
+    "rows": [
+      {
+        "partner": "CSH",
+        "main_takeaways": "Top volume: 40 signups, 2 FTD, $340 profit at $0 cost.",
+        "propose_action_items": "Scale CSH, keep as main driver.",
+        "budget_move": "Assign more budget to CSH."
+      },
+      {
+        "partner": "SIGB",
+        "main_takeaways": "Most efficient: 5 signups, 1 FTD, $120 profit at $0 cost.",
+        "propose_action_items": "Scale SIGB on same brands.",
+        "budget_move": "Test small budget for SIGB."
+      },
+      {
+        "partner": "WIZ",
+        "main_takeaways": "Breakeven: $150 revenue for $150 budget, 1 FTD.",
+        "propose_action_items": "Hold and optimize, do not scale yet.",
+        "budget_move": "Hold budget at $150."
+      },
+      {
+        "partner": "SPI",
+        "main_takeaways": "Cost without return: $21 spend, 5 signups, 0 FTD.",
+        "propose_action_items": "Pause if no FTD soon.",
+        "budget_move": "Pause / cut budget."
+      }
+    ]
   },
   "inactive_partners": [
     "FXM",
