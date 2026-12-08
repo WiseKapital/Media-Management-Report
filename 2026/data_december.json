@@ -3,8 +3,8 @@
   "label": "December 2026",
   "date_range": {
     "start": "2026-12-01",
-    "end": "2026-12-07",
-    "days": 7
+    "end": "2026-12-08",
+    "days": 8
   },
   "team_kpis": {
     "budget": 5500,
@@ -28,23 +28,23 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 74,
-      "rr": 325
+      "mtd": 83,
+      "rr": 322
     },
     "cpr": {
       "kpi": 200,
       "mtd": 21.0,
-      "rr": 93.0
+      "rr": 81.38
     },
     "cpa": {
       "kpi": 250,
       "mtd": 4,
-      "rr": 17
+      "rr": 16
     },
     "revenue": 610.0,
-    "budget": 171.0,
-    "profit": 439.0,
-    "roi": "1:3.57"
+    "budget": 321.0,
+    "profit": 289.0,
+    "roi": "1:1.90"
   },
   "daily_series": [
     {
@@ -85,11 +85,11 @@
       "label": "Dec 9",
       "period": "07-09",
       "leads": 0,
-      "signups": 25,
+      "signups": 34,
       "cpr": 21.0,
       "users": 1,
       "rev": 200,
-      "budget": 7
+      "budget": 157
     },
     {
       "date": "2026-12-12",
@@ -185,12 +185,12 @@
       "name": "CSH",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 40,
-      "sigRr": 177,
+      "sigMtd": 48,
+      "sigRr": 186,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 2,
-      "cpaRr": 9,
+      "cpaRr": 8,
       "rev": 340.0,
       "budget": 0,
       "profit": 340.0,
@@ -201,7 +201,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 8,
-      "sigRr": 35,
+      "sigRr": 31,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -212,28 +212,13 @@
       "status": "working-well"
     },
     {
-      "name": "WIZ",
-      "cplMtd": 0,
-      "cplRr": 0,
-      "sigMtd": 6,
-      "sigRr": 27,
-      "cprMtd": 0,
-      "cprRr": 0,
-      "cpaMtd": 1,
-      "cpaRr": 4,
-      "rev": 150.0,
-      "budget": 150,
-      "profit": 0,
-      "status": "working-well"
-    },
-    {
       "name": "SPI",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 5,
-      "sigRr": 22,
+      "sigMtd": 6,
+      "sigRr": 23,
       "cprMtd": 21.0,
-      "cprRr": 93.0,
+      "cprRr": 81.38,
       "cpaMtd": 0,
       "cpaRr": 0,
       "rev": 0,
@@ -242,11 +227,26 @@
       "status": "neutral"
     },
     {
+      "name": "WIZ",
+      "cplMtd": 0,
+      "cplRr": 0,
+      "sigMtd": 6,
+      "sigRr": 23,
+      "cprMtd": 0,
+      "cprRr": 0,
+      "cpaMtd": 1,
+      "cpaRr": 4,
+      "rev": 150.0,
+      "budget": 300,
+      "profit": -150,
+      "status": "working-well"
+    },
+    {
       "name": "SIGB",
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 5,
-      "sigRr": 22,
+      "sigRr": 19,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 1,
@@ -261,7 +261,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 2,
-      "sigRr": 9,
+      "sigRr": 8,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -276,7 +276,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 2,
-      "sigRr": 9,
+      "sigRr": 8,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -401,12 +401,12 @@
     {
       "advertiser": "ALL IN AFFILIATES",
       "brand": "FieryPlay Casino",
-      "signups": 5,
+      "signups": 6,
       "ftd": 0,
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "SPI (5 SignUps)"
+      "media_partners": "SPI (6 SignUps)"
     },
     {
       "advertiser": "ALL IN AFFILIATES",
@@ -441,12 +441,12 @@
     {
       "advertiser": "BASHER AGENCY",
       "brand": "LavishLuck Sweepstakes Casino",
-      "signups": 20,
+      "signups": 24,
       "ftd": 1,
       "revenue": 140.0,
       "budget": 0.0,
       "profit": 140.0,
-      "media_partners": "CSH (19 SignUps, 1 Ftd, $140.00) | SIGB (1 SignUps)"
+      "media_partners": "CSH (23 SignUps, 1 Ftd, $140.00) | SIGB (1 SignUps)"
     },
     {
       "advertiser": "BASHER AGENCY",
@@ -494,19 +494,19 @@
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
-      "budget": 150.0,
-      "profit": -150.0,
+      "budget": 300.0,
+      "profit": -300.0,
       "media_partners": "-"
     },
     {
       "advertiser": "CardCrush",
       "brand": "cardcrush_direct",
-      "signups": 20,
+      "signups": 24,
       "ftd": 1,
       "revenue": 200.0,
       "budget": 0.0,
       "profit": 200.0,
-      "media_partners": "CHA (1 SignUps) | CSH (18 SignUps, 1 Ftd, $200.00) | MOD (1 SignUps)"
+      "media_partners": "CHA (1 SignUps) | CSH (22 SignUps, 1 Ftd, $200.00) | MOD (1 SignUps)"
     },
     {
       "advertiser": "Eskhol Real_LoneS",
@@ -680,11 +680,11 @@
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 74,
+    "signups": 83,
     "ftd": 4,
     "revenue": 610.0,
-    "budget": 171.0,
-    "profit": 439.0
+    "budget": 321.0,
+    "profit": 289.0
   },
   "inactive_partners": [
     "FXM",
