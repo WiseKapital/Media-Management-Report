@@ -405,6 +405,21 @@
       "budget": 0,
       "profit": 0,
       "status": "working-well"
+    },
+    {
+      "name": "TRA",
+      "cplMtd": 0,
+      "cplRr": 0,
+      "sigMtd": 0,
+      "sigRr": 0,
+      "cprMtd": 0,
+      "cprRr": 0,
+      "cpaMtd": 0,
+      "cpaRr": 0,
+      "rev": 0,
+      "budget": 240,
+      "profit": -240,
+      "status": "neutral"
     }
   ],
   "advertisers_brands": [
