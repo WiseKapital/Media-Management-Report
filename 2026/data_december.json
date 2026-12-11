@@ -28,13 +28,13 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 129,
-      "rr": 365
+      "mtd": 108,
+      "rr": 334
     },
     "cpr": {
       "kpi": 200,
       "mtd": 21.0,
-      "rr": 59.18
+      "rr": 65.1
     },
     "cpa": {
       "kpi": 250,
@@ -85,7 +85,7 @@
       "label": "Dec 9",
       "period": "07-09",
       "leads": 0,
-      "signups": 56,
+      "signups": 46,
       "cpr": 21.0,
       "users": 2,
       "rev": 350,
@@ -96,7 +96,7 @@
       "label": "Dec 12",
       "period": "10-12",
       "leads": 0,
-      "signups": 24,
+      "signups": 13,
       "cpr": 21.0,
       "users": 1,
       "rev": 150,
@@ -185,8 +185,8 @@
       "name": "CSH",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 64,
-      "sigRr": 180,
+      "sigMtd": 62,
+      "sigRr": 192,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 2,
@@ -197,26 +197,11 @@
       "status": "working-well"
     },
     {
-      "name": "WIZ",
-      "cplMtd": 0,
-      "cplRr": 0,
-      "sigMtd": 26,
-      "sigRr": 73,
-      "cprMtd": 0,
-      "cprRr": 0,
-      "cpaMtd": 2,
-      "cpaRr": 6,
-      "rev": 300.0,
-      "budget": 150,
-      "profit": 150.0,
-      "status": "working-well"
-    },
-    {
       "name": "VENE",
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 9,
-      "sigRr": 25,
+      "sigRr": 28,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -227,11 +212,26 @@
       "status": "working-well"
     },
     {
-      "name": "SIGB",
+      "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 8,
-      "sigRr": 23,
+      "sigRr": 25,
+      "cprMtd": 0,
+      "cprRr": 0,
+      "cpaMtd": 2,
+      "cpaRr": 6,
+      "rev": 300.0,
+      "budget": 150,
+      "profit": 150.0,
+      "status": "working-well"
+    },
+    {
+      "name": "SIGB",
+      "cplMtd": 0,
+      "cplRr": 0,
+      "sigMtd": 7,
+      "sigRr": 22,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 1,
@@ -246,9 +246,9 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 6,
-      "sigRr": 17,
+      "sigRr": 19,
       "cprMtd": 21.0,
-      "cprRr": 59.18,
+      "cprRr": 65.1,
       "cpaMtd": 0,
       "cpaRr": 0,
       "rev": 0,
@@ -261,7 +261,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 4,
-      "sigRr": 11,
+      "sigRr": 12,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -501,12 +501,12 @@
     {
       "advertiser": "BASHER AGENCY",
       "brand": "Sweet Sweeps",
-      "signups": 3,
+      "signups": 2,
       "ftd": 0,
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "CSH (3 SignUps)"
+      "media_partners": "CSH (2 SignUps)"
     },
     {
       "advertiser": "CHANCED",
@@ -551,12 +551,12 @@
     {
       "advertiser": "CardCrush",
       "brand": "cardcrush_direct",
-      "signups": 30,
+      "signups": 28,
       "ftd": 1,
       "revenue": 200.0,
       "budget": 0.0,
       "profit": 200.0,
-      "media_partners": "CHA (1 SignUps) | CSH (27 SignUps, 1 Ftd, $200.00) | MOD (1 SignUps) | SIGB (1 SignUps)"
+      "media_partners": "CHA (1 SignUps) | CSH (26 SignUps, 1 Ftd, $200.00) | MOD (1 SignUps)"
     },
     {
       "advertiser": "Eskhol Real_LoneS",
@@ -597,16 +597,6 @@
       "budget": 0.0,
       "profit": 120.0,
       "media_partners": "ADM (1 SignUps) | SIGB (4 SignUps, 1 Ftd, $120.00)"
-    },
-    {
-      "advertiser": "GAMETIME DIGITAL",
-      "brand": "Baba",
-      "signups": 1,
-      "ftd": 0,
-      "revenue": 0.0,
-      "budget": 0.0,
-      "profit": 0.0,
-      "media_partners": "WIZ (1 SignUps)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
@@ -741,16 +731,16 @@
     {
       "advertiser": "SWEEPDREAMS",
       "brand": "Big Pirates",
-      "signups": 19,
+      "signups": 2,
       "ftd": 0,
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "WIZ (19 SignUps)"
+      "media_partners": "WIZ (2 SignUps)"
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 129,
+    "signups": 108,
     "ftd": 6,
     "revenue": 910.0,
     "budget": 411.0,
