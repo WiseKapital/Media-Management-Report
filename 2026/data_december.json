@@ -28,8 +28,8 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 187,
-      "rr": 412
+      "mtd": 224,
+      "rr": 496
     },
     "cpr": {
       "kpi": 200,
@@ -38,13 +38,13 @@
     },
     "cpa": {
       "kpi": 250,
-      "mtd": 11,
-      "rr": 23
+      "mtd": 15,
+      "rr": 33
     },
-    "revenue": 1810.0,
+    "revenue": 2610.0,
     "budget": 171.0,
-    "profit": 1639.0,
-    "roi": "1:10.58"
+    "profit": 2439.0,
+    "roi": "1:15.26"
   },
   "daily_series": [
     {
@@ -107,10 +107,10 @@
       "label": "Dec 15",
       "period": "13-15",
       "leads": 0,
-      "signups": 42,
+      "signups": 79,
       "cpr": 0.0,
-      "users": 3,
-      "rev": 600,
+      "users": 7,
+      "rev": 1400,
       "budget": 0
     },
     {
@@ -200,15 +200,15 @@
       "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 63,
-      "sigRr": 140,
+      "sigMtd": 100,
+      "sigRr": 221,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 4,
-      "cpaRr": 9,
-      "rev": 600.0,
+      "cpaMtd": 8,
+      "cpaRr": 18,
+      "rev": 1400.0,
       "budget": 150,
-      "profit": 450.0,
+      "profit": 1250.0,
       "status": "working-well"
     },
     {
@@ -750,7 +750,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": " 【entity-MOLOTOV¦canonical_name=MOLOTOV】",
+      "brand": " MOLOTOV",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -797,14 +797,24 @@
       "budget": 0.0,
       "profit": 300.0,
       "media_partners": "WIZ (50 SignUps, 2 Ftd, $300.00)"
+    },
+    {
+      "advertiser": "PULSZ",
+      "brand": "Pulsz",
+      "signups": 37,
+      "ftd": 4,
+      "revenue": 800.0,
+      "budget": 0.0,
+      "profit": 800.0,
+      "media_partners": "WIZ (37 SignUps, 4 Ftd, $800.00)"
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 187,
-    "ftd": 11,
-    "revenue": 1810.0,
+    "signups": 224,
+    "ftd": 15,
+    "revenue": 2610.0,
     "budget": 171.0,
-    "profit": 1639.0
+    "profit": 2439.0
   },
   "inactive_partners": [
     "FXM",
