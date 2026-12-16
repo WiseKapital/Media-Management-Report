@@ -29,7 +29,7 @@
     "signups": {
       "kpi": 1000,
       "mtd": 330,
-      "rr": 641
+      "rr": 554
     },
     "cpr": {
       "kpi": 200,
@@ -39,7 +39,7 @@
     "cpa": {
       "kpi": 250,
       "mtd": 19,
-      "rr": 37
+      "rr": 28
     },
     "revenue": 3310.0,
     "budget": 438.0,
@@ -185,12 +185,12 @@
       "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 145,
-      "sigRr": 281,
+      "sigMtd": 147,
+      "sigRr": 194,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 12,
-      "cpaRr": 23,
+      "cpaRr": 14,
       "rev": 2100.0,
       "budget": 300,
       "profit": 1800.0,
@@ -378,21 +378,6 @@
     },
     {
       "name": "CBO",
-      "cplMtd": 0,
-      "cplRr": 0,
-      "sigMtd": 2,
-      "sigRr": 4,
-      "cprMtd": 0,
-      "cprRr": 0,
-      "cpaMtd": 0,
-      "cpaRr": 0,
-      "rev": 0,
-      "budget": 0,
-      "profit": 0,
-      "status": "working-well"
-    },
-    {
-      "name": "TEST",
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 2,
@@ -841,7 +826,7 @@
       "revenue": 200.0,
       "budget": 0.0,
       "profit": 200.0,
-      "media_partners": "AWM (1 SignUps) | CSH (9 SignUps) | LGL (1 SignUps) | TEST (2 SignUps) | WIZ (9 SignUps, 1 Ftd, $200.00)"
+      "media_partners": "AWM (1 SignUps) | CSH (9 SignUps) | LGL (1 SignUps) | WIZ (11 SignUps, 1 Ftd, $200.00)"
     },
     {
       "advertiser": "OTHERS",
