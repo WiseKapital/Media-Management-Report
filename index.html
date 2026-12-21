@@ -1464,7 +1464,7 @@
           const cprRrVal = p._cprRr;
 
           return `
-          <tr class="hover:bg-slate-50 cpr-row" data-budget="${b}" data-cpr="${p.cprMtd||0}" data-registrations="${sigVal}" data-users="${usersVal}" data-revenue="${r}" data-status="${statusWeight[p.status] || 0}">
+          <tr class="hover:bg-slate-50 cpr-row" data-budget="${b}" data-cpr="${p.cprMtd||0}" data-registrations="${sigVal}" data-users="${usersVal}" data-revenue="${r}" data-status="${statusWeight['working-well']}">
             <td class="p-2 font-bold">${p.name}</td>
             <td class="text-center font-semibold text-slate-700">${bKpiDisplay}</td>
             <td class="text-center font-bold">$${b}</td>
@@ -1476,7 +1476,7 @@
             <td class="text-center font-bold">${usersVal}</td>
             <td class="text-center font-bold">${revDisplay}</td>
             <td class="text-center font-bold">${roi}</td>
-            <td class="p-2 text-center whitespace-nowrap">${badge}</td>
+            <td class="p-2 text-center whitespace-nowrap">${getStatusBadge('working-well')}</td>
           </tr>`;
         }
 
