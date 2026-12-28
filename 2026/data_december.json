@@ -38,13 +38,13 @@
     },
     "cpa": {
       "kpi": 250,
-      "mtd": 35,
+      "mtd": 36,
       "rr": 31
     },
-    "revenue": 5760.0,
+    "revenue": 5960.0,
     "budget": 1360.0,
-    "profit": 4400.0,
-    "roi": "1:4.24"
+    "profit": 4600.0,
+    "roi": "1:4.38"
   },
   "daily_series": [
     {
@@ -164,8 +164,8 @@
       "leads": 0,
       "signups": 12,
       "cpr": 0.6,
-      "users": 1,
-      "rev": 250,
+      "users": 2,
+      "rev": 450,
       "budget": 150
     },
     {
@@ -189,11 +189,11 @@
       "sigRr": 193,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 19,
+      "cpaMtd": 20,
       "cpaRr": 14,
-      "rev": 3250.0,
+      "rev": 3450.0,
       "budget": 750,
-      "profit": 2500.0,
+      "profit": 2700.0,
       "status": "working-well"
     },
     {
@@ -965,7 +965,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": " 【entity-MOLOTOV¦canonical_name=MOLOTOV】",
+      "brand": " MOLOTOV",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -987,11 +987,11 @@
       "advertiser": "MegaBonanza D",
       "brand": "megabonanza",
       "signups": 52,
-      "ftd": 3,
-      "revenue": 600.0,
+      "ftd": 4,
+      "revenue": 800.0,
       "budget": 0.0,
-      "profit": 600.0,
-      "media_partners": "ADM (2 SignUps) | CSH (19 SignUps) | SAF (2 SignUps) | WIZ (29 SignUps, 3 Ftd, $600.00)"
+      "profit": 800.0,
+      "media_partners": "ADM (2 SignUps) | CSH (19 SignUps) | SAF (2 SignUps) | WIZ (29 SignUps, 4 Ftd, $800.00)"
     },
     {
       "advertiser": "OTHERS",
@@ -1046,10 +1046,10 @@
   ],
   "advertisers_brands_totals": {
     "signups": 564,
-    "ftd": 35,
-    "revenue": 5760.0,
+    "ftd": 36,
+    "revenue": 5960.0,
     "budget": 1360.0,
-    "profit": 4400.0
+    "profit": 4600.0
   },
   "inactive_partners": [
     "FXM",
