@@ -42,9 +42,9 @@
       "rr": 31
     },
     "revenue": 5960.0,
-    "budget": 1360.0,
-    "profit": 4600.0,
-    "roi": "1:4.38"
+    "budget": 1140.0,
+    "profit": 4820.0,
+    "roi": "1:5.23"
   },
   "daily_series": [
     {
@@ -155,7 +155,7 @@
       "cpr": 1.84,
       "users": 4,
       "rev": 700,
-      "budget": 220
+      "budget": 0
     },
     {
       "date": "2026-12-30",
@@ -555,21 +555,6 @@
       "budget": 0,
       "profit": 0,
       "status": "working-well"
-    },
-    {
-      "name": "FTD",
-      "cplMtd": 0,
-      "cplRr": 0,
-      "sigMtd": 0,
-      "sigRr": 0,
-      "cprMtd": 0,
-      "cprRr": 0,
-      "cpaMtd": 0,
-      "cpaRr": 0,
-      "rev": 0,
-      "budget": 220,
-      "profit": -220,
-      "status": "neutral"
     }
   ],
   "advertisers_brands": [
@@ -925,7 +910,7 @@
     },
     {
       "advertiser": "GAMETIME DIGITAL",
-      "brand": " 【entity-The Boss¦canonical_name=The Boss】",
+      "brand": " The Boss",
       "signups": 26,
       "ftd": 1,
       "revenue": 0.0,
@@ -965,7 +950,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": " MOLOTOV",
+      "brand": " 【entity-MOLOTOV¦canonical_name=MOLOTOV】",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -1019,9 +1004,9 @@
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
-      "budget": 355.0,
-      "profit": -355.0,
-      "media_partners": "SAF (0 SignUps) | FTD (0 SignUps)"
+      "budget": 135.0,
+      "profit": -135.0,
+      "media_partners": "SAF (0 SignUps)"
     },
     {
       "advertiser": "Pulsz",
@@ -1048,8 +1033,8 @@
     "signups": 564,
     "ftd": 36,
     "revenue": 5960.0,
-    "budget": 1360.0,
-    "profit": 4600.0
+    "budget": 1140.0,
+    "profit": 4820.0
   },
   "inactive_partners": [
     "FXM",
