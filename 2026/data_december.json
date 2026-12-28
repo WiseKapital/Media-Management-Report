@@ -33,7 +33,7 @@
     },
     "cpr": {
       "kpi": 200,
-      "mtd": 28.0,
+      "mtd": 21.0,
       "rr": 31.0
     },
     "cpa": {
@@ -53,7 +53,7 @@
       "period": "01",
       "leads": 0,
       "signups": 2,
-      "cpr": 0.1,
+      "cpr": 0.08,
       "users": 0,
       "rev": 0,
       "budget": 7
@@ -64,7 +64,7 @@
       "period": "02-03",
       "leads": 0,
       "signups": 12,
-      "cpr": 0.6,
+      "cpr": 0.45,
       "users": 1,
       "rev": 140,
       "budget": 7
@@ -75,7 +75,7 @@
       "period": "04-06",
       "leads": 0,
       "signups": 35,
-      "cpr": 1.74,
+      "cpr": 1.31,
       "users": 2,
       "rev": 270,
       "budget": 150
@@ -86,7 +86,7 @@
       "period": "07-09",
       "leads": 0,
       "signups": 56,
-      "cpr": 2.78,
+      "cpr": 2.09,
       "users": 2,
       "rev": 350,
       "budget": 7
@@ -97,7 +97,7 @@
       "period": "10-12",
       "leads": 0,
       "signups": 40,
-      "cpr": 1.99,
+      "cpr": 1.49,
       "users": 3,
       "rev": 450,
       "budget": 0
@@ -108,7 +108,7 @@
       "period": "13-15",
       "leads": 0,
       "signups": 132,
-      "cpr": 6.55,
+      "cpr": 4.91,
       "users": 9,
       "rev": 1750,
       "budget": 267
@@ -119,7 +119,7 @@
       "period": "16-18",
       "leads": 0,
       "signups": 155,
-      "cpr": 7.68,
+      "cpr": 5.75,
       "users": 9,
       "rev": 1100,
       "budget": 267
@@ -130,7 +130,7 @@
       "period": "19-21",
       "leads": 1,
       "signups": 61,
-      "cpr": 3.03,
+      "cpr": 2.27,
       "users": 3,
       "rev": 550,
       "budget": 285
@@ -141,7 +141,7 @@
       "period": "22-24",
       "leads": 0,
       "signups": 22,
-      "cpr": 1.09,
+      "cpr": 0.82,
       "users": 1,
       "rev": 200,
       "budget": 0
@@ -152,7 +152,7 @@
       "period": "25-27",
       "leads": 0,
       "signups": 37,
-      "cpr": 1.84,
+      "cpr": 1.38,
       "users": 4,
       "rev": 700,
       "budget": 0
@@ -163,7 +163,7 @@
       "period": "28-30",
       "leads": 0,
       "signups": 12,
-      "cpr": 0.6,
+      "cpr": 0.45,
       "users": 2,
       "rev": 450,
       "budget": 150
@@ -232,7 +232,7 @@
       "cplRr": 0,
       "sigMtd": 36,
       "sigRr": 40,
-      "cprMtd": 28.0,
+      "cprMtd": 21.0,
       "cprRr": 31.0,
       "cpaMtd": 0,
       "cpaRr": 0,
@@ -910,7 +910,7 @@
     },
     {
       "advertiser": "GAMETIME DIGITAL",
-      "brand": " The Boss",
+      "brand": " 【entity-The Boss¦canonical_name=The Boss】",
       "signups": 26,
       "ftd": 1,
       "revenue": 0.0,
