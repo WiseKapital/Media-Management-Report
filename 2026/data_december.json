@@ -3,8 +3,8 @@
   "label": "December 2026",
   "date_range": {
     "start": "2026-12-01",
-    "end": "2026-12-30",
-    "days": 30
+    "end": "2026-12-31",
+    "days": 31
   },
   "team_kpis": {
     "budget": 5500,
@@ -28,8 +28,8 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 629,
-      "rr": 574
+      "mtd": 610,
+      "rr": 610
     },
     "cpr": {
       "kpi": 200,
@@ -39,12 +39,12 @@
     "cpa": {
       "kpi": 250,
       "mtd": 39,
-      "rr": 32
+      "rr": 38
     },
-    "revenue": 6160.0,
-    "budget": 1147.0,
-    "profit": 5013.0,
-    "roi": "1:5.37"
+    "revenue": 6360.0,
+    "budget": 1140.0,
+    "profit": 5220.0,
+    "roi": "1:5.58"
   },
   "daily_series": [
     {
@@ -162,21 +162,21 @@
       "label": "Dec 30",
       "period": "28-30",
       "leads": 0,
-      "signups": 77,
+      "signups": 46,
       "cpr": 0.45,
-      "users": 5,
+      "users": 4,
       "rev": 650,
-      "budget": 157
+      "budget": 150
     },
     {
       "date": "2026-12-31",
       "label": "Dec 31",
       "period": "31",
       "leads": 0,
-      "signups": 0,
+      "signups": 12,
       "cpr": 0.0,
-      "users": 0,
-      "rev": 0,
+      "users": 1,
+      "rev": 200,
       "budget": 0
     }
   ],
@@ -185,30 +185,30 @@
       "name": "WIZ",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 244,
-      "sigRr": 180,
+      "sigMtd": 202,
+      "sigRr": 202,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 19,
-      "cpaRr": 13,
-      "rev": 3150.0,
+      "cpaMtd": 16,
+      "cpaRr": 16,
+      "rev": 2550.0,
       "budget": 750,
-      "profit": 2400.0,
+      "profit": 1800.0,
       "status": "working-well"
     },
     {
       "name": "CSH",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 89,
-      "sigRr": 92,
+      "sigMtd": 99,
+      "sigRr": 99,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 3,
-      "cpaRr": 3,
-      "rev": 490.0,
+      "cpaMtd": 4,
+      "cpaRr": 4,
+      "rev": 750.0,
       "budget": 0,
-      "profit": 490.0,
+      "profit": 750.0,
       "status": "working-well"
     },
     {
@@ -216,7 +216,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 71,
-      "sigRr": 73,
+      "sigRr": 71,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -230,8 +230,8 @@
       "name": "SAF",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 39,
-      "sigRr": 40,
+      "sigMtd": 41,
+      "sigRr": 41,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 1,
@@ -246,14 +246,14 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 36,
-      "sigRr": 37,
+      "sigRr": 36,
       "cprMtd": 21.0,
       "cprRr": 21.0,
       "cpaMtd": 0,
       "cpaRr": 0,
       "rev": 0,
-      "budget": 28,
-      "profit": -28,
+      "budget": 21,
+      "profit": -21,
       "status": "neutral"
     },
     {
@@ -261,7 +261,7 @@
       "cplMtd": 0,
       "cplRr": 0,
       "sigMtd": 29,
-      "sigRr": 30,
+      "sigRr": 29,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 1,
@@ -275,8 +275,8 @@
       "name": "ADM",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 17,
-      "sigRr": 18,
+      "sigMtd": 19,
+      "sigRr": 19,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -290,8 +290,8 @@
       "name": "SIGB",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 14,
-      "sigRr": 14,
+      "sigMtd": 15,
+      "sigRr": 15,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 1,
@@ -305,15 +305,15 @@
       "name": "TAK",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 14,
-      "sigRr": 14,
+      "sigMtd": 15,
+      "sigRr": 15,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 3,
-      "cpaRr": 3,
-      "rev": 600.0,
+      "cpaMtd": 4,
+      "cpaRr": 4,
+      "rev": 800.0,
       "budget": 0,
-      "profit": 600.0,
+      "profit": 800.0,
       "status": "working-well"
     },
     {
@@ -335,8 +335,8 @@
       "name": "LGL",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 11,
-      "sigRr": 11,
+      "sigMtd": 12,
+      "sigRr": 12,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -350,8 +350,8 @@
       "name": "VRP",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 8,
-      "sigRr": 8,
+      "sigMtd": 9,
+      "sigRr": 9,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 6,
@@ -377,6 +377,21 @@
       "status": "working-well"
     },
     {
+      "name": "CHA",
+      "cplMtd": 1,
+      "cplRr": 1,
+      "sigMtd": 7,
+      "sigRr": 7,
+      "cprMtd": 0,
+      "cprRr": 0,
+      "cpaMtd": 1,
+      "cpaRr": 1,
+      "rev": 150.0,
+      "budget": 0,
+      "profit": 150.0,
+      "status": "working-well"
+    },
+    {
       "name": "SWM",
       "cplMtd": 0,
       "cplRr": 0,
@@ -392,18 +407,18 @@
       "status": "working-well"
     },
     {
-      "name": "CHA",
-      "cplMtd": 1,
-      "cplRr": 1,
-      "sigMtd": 4,
-      "sigRr": 4,
+      "name": "EMO",
+      "cplMtd": 0,
+      "cplRr": 0,
+      "sigMtd": 5,
+      "sigRr": 5,
       "cprMtd": 0,
       "cprRr": 0,
-      "cpaMtd": 1,
-      "cpaRr": 1,
-      "rev": 150.0,
+      "cpaMtd": 0,
+      "cpaRr": 0,
+      "rev": 0,
       "budget": 0,
-      "profit": 150.0,
+      "profit": 0,
       "status": "working-well"
     },
     {
@@ -442,21 +457,6 @@
       "cplRr": 0,
       "sigMtd": 3,
       "sigRr": 3,
-      "cprMtd": 0,
-      "cprRr": 0,
-      "cpaMtd": 0,
-      "cpaRr": 0,
-      "rev": 0,
-      "budget": 0,
-      "profit": 0,
-      "status": "working-well"
-    },
-    {
-      "name": "EMO",
-      "cplMtd": 0,
-      "cplRr": 0,
-      "sigMtd": 2,
-      "sigRr": 2,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 0,
@@ -542,21 +542,6 @@
       "status": "working-well"
     },
     {
-      "name": "WDG",
-      "cplMtd": 0,
-      "cplRr": 0,
-      "sigMtd": 1,
-      "sigRr": 1,
-      "cprMtd": 0,
-      "cprRr": 0,
-      "cpaMtd": 0,
-      "cpaRr": 0,
-      "rev": 0,
-      "budget": 0,
-      "profit": 0,
-      "status": "working-well"
-    },
-    {
       "name": "DRCT",
       "cplMtd": 0,
       "cplRr": 0,
@@ -600,6 +585,36 @@
       "budget": 0,
       "profit": 0,
       "status": "working-well"
+    },
+    {
+      "name": "WDG",
+      "cplMtd": 0,
+      "cplRr": 0,
+      "sigMtd": 0,
+      "sigRr": 0,
+      "cprMtd": 0,
+      "cprRr": 0,
+      "cpaMtd": 1,
+      "cpaRr": 1,
+      "rev": 200.0,
+      "budget": 0,
+      "profit": 200.0,
+      "status": "working-well"
+    },
+    {
+      "name": "Unknown",
+      "cplMtd": 0,
+      "cplRr": 0,
+      "sigMtd": 0,
+      "sigRr": 0,
+      "cprMtd": 0,
+      "cprRr": 0,
+      "cpaMtd": 1,
+      "cpaRr": 1,
+      "rev": 140.0,
+      "budget": 0,
+      "profit": 140.0,
+      "status": "working-well"
     }
   ],
   "advertisers_brands": [
@@ -636,12 +651,12 @@
     {
       "advertiser": "ALL IN AFFILIATES",
       "brand": "Ice Casino",
-      "signups": 28,
+      "signups": 27,
       "ftd": 0,
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "LUM (8 SignUps) | SPI (19 SignUps) | WDG (1 SignUps)"
+      "media_partners": "LUM (8 SignUps) | SPI (19 SignUps)"
     },
     {
       "advertiser": "ALL IN AFFILIATES",
@@ -656,22 +671,22 @@
     {
       "advertiser": "B2S",
       "brand": "hellomillions",
-      "signups": 12,
+      "signups": 14,
       "ftd": 6,
       "revenue": 1200.0,
       "budget": 0.0,
       "profit": 1200.0,
-      "media_partners": "AWM (2 SignUps) | CBO (2 SignUps) | SAF (1 SignUps) | VRP (7 SignUps, 6 Ftd, $1200.00)"
+      "media_partners": "AWM (2 SignUps) | CBO (2 SignUps) | EMO (1 SignUps) | SAF (1 SignUps) | VRP (8 SignUps, 6 Ftd, $1200.00)"
     },
     {
       "advertiser": "B2S",
       "brand": "spinblitz",
-      "signups": 18,
-      "ftd": 2,
-      "revenue": 400.0,
+      "signups": 20,
+      "ftd": 3,
+      "revenue": 600.0,
       "budget": 0.0,
-      "profit": 400.0,
-      "media_partners": "TAK (12 SignUps, 2 Ftd, $400.00) | WIZ (6 SignUps)"
+      "profit": 600.0,
+      "media_partners": "LGL (1 SignUps) | TAK (13 SignUps, 3 Ftd, $600.00) | WIZ (6 SignUps)"
     },
     {
       "advertiser": "B2S",
@@ -695,16 +710,6 @@
     },
     {
       "advertiser": "BASHER AGENCY",
-      "brand": "LavishLuck Sweepstakes Casino",
-      "signups": 34,
-      "ftd": 1,
-      "revenue": 140.0,
-      "budget": 0.0,
-      "profit": 140.0,
-      "media_partners": "CSH (33 SignUps, 1 Ftd, $140.00) | SIGB (1 SignUps)"
-    },
-    {
-      "advertiser": "BASHER AGENCY",
       "brand": "Cazimbo",
       "signups": 0,
       "ftd": 0,
@@ -712,6 +717,16 @@
       "budget": 0.0,
       "profit": 0.0,
       "media_partners": "-"
+    },
+    {
+      "advertiser": "BASHER AGENCY",
+      "brand": "LavishLuck Sweepstakes Casino",
+      "signups": 24,
+      "ftd": 0,
+      "revenue": 0.0,
+      "budget": 0.0,
+      "profit": 0.0,
+      "media_partners": "CSH (24 SignUps)"
     },
     {
       "advertiser": "BASHER AGENCY",
@@ -756,12 +771,12 @@
     {
       "advertiser": "CHANCED",
       "brand": "Punt",
-      "signups": 1,
+      "signups": 2,
       "ftd": 0,
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "EMO (1 SignUps)"
+      "media_partners": "EMO (2 SignUps)"
     },
     {
       "advertiser": "COINSROYALE",
@@ -786,12 +801,12 @@
     {
       "advertiser": "CardCrush",
       "brand": "cardcrush_direct",
-      "signups": 60,
+      "signups": 61,
       "ftd": 2,
       "revenue": 400.0,
       "budget": 0.0,
       "profit": 400.0,
-      "media_partners": "AWM (12 SignUps) | CHA (1 SignUps) | CSH (36 SignUps, 1 Ftd, $200.00) | LGL (2 SignUps) | MOD (3 SignUps) | SAF (1 SignUps) | SIGB (1 SignUps) | TAK (2 SignUps, 1 Ftd, $200.00) | VENE (1 SignUps) | VRP (1 SignUps)"
+      "media_partners": "AWM (12 SignUps) | CHA (1 SignUps) | CSH (36 SignUps, 1 Ftd, $200.00) | EMO (1 SignUps) | LGL (2 SignUps) | MOD (3 SignUps) | SAF (1 SignUps) | SIGB (1 SignUps) | TAK (2 SignUps, 1 Ftd, $200.00) | VENE (1 SignUps) | VRP (1 SignUps)"
     },
     {
       "advertiser": "Eskhol Real_LoneS",
@@ -826,22 +841,22 @@
     {
       "advertiser": "GAMETIME DIGITAL",
       "brand": "LuckyBunny",
-      "signups": 9,
+      "signups": 10,
       "ftd": 1,
       "revenue": 120.0,
       "budget": 0.0,
       "profit": 120.0,
-      "media_partners": "ADM (1 SignUps) | SIGB (8 SignUps, 1 Ftd, $120.00)"
+      "media_partners": "ADM (1 SignUps) | SIGB (9 SignUps, 1 Ftd, $120.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
       "brand": "Richsweeps",
-      "signups": 2,
+      "signups": 3,
       "ftd": 1,
       "revenue": 100.0,
       "budget": 0.0,
       "profit": 100.0,
-      "media_partners": "REP (2 SignUps) | WIZ (1 Ftd, $100.00)"
+      "media_partners": "CHA (1 SignUps) | REP (2 SignUps) | WIZ (1 Ftd, $100.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
@@ -906,12 +921,12 @@
     {
       "advertiser": "GAMETIME DIGITAL",
       "brand": "LavishLuck",
-      "signups": 4,
-      "ftd": 0,
-      "revenue": 0.0,
+      "signups": 5,
+      "ftd": 1,
+      "revenue": 140.0,
       "budget": 0.0,
-      "profit": 0.0,
-      "media_partners": "SIGB (4 SignUps)"
+      "profit": 140.0,
+      "media_partners": "SIGB (5 SignUps) | Unknown (1 Ftd, $140.00)"
     },
     {
       "advertiser": "GAMETIME DIGITAL",
@@ -1005,7 +1020,7 @@
     },
     {
       "advertiser": "IMPACT",
-      "brand": " 【entity-MOLOTOV¦canonical_name=MOLOTOV】",
+      "brand": " MOLOTOV",
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
@@ -1049,8 +1064,8 @@
       "signups": 0,
       "ftd": 0,
       "revenue": 0.0,
-      "budget": 21.0,
-      "profit": -21.0,
+      "budget": 14.0,
+      "profit": -14.0,
       "media_partners": "SPI (0 SignUps)"
     },
     {
@@ -1064,6 +1079,26 @@
       "media_partners": "SAF (0 SignUps)"
     },
     {
+      "advertiser": "Pulsz",
+      "brand": "pulsz",
+      "signups": 51,
+      "ftd": 6,
+      "revenue": 1200.0,
+      "budget": 0.0,
+      "profit": 1200.0,
+      "media_partners": "ADM (2 SignUps) | CSH (19 SignUps, 2 Ftd, $400.00) | SAF (2 SignUps) | WIZ (28 SignUps, 3 Ftd, $600.00) | WDG (5 SignUps, 1 Ftd, $200.00)"
+    },
+    {
+      "advertiser": "Pulsz",
+      "brand": "pulszbingo",
+      "signups": 0,
+      "ftd": 0,
+      "revenue": 0.0,
+      "budget": 0.0,
+      "profit": 0.0,
+      "media_partners": "-"
+    },
+    {
       "advertiser": "SWEEPDREAMS",
       "brand": "Big Pirates",
       "signups": 141,
@@ -1074,32 +1109,22 @@
       "media_partners": "AWM (22 SignUps) | CSH (3 SignUps, 1 Ftd, $150.00) | LGL (4 SignUps) | REP (1 SignUps) | SAF (19 SignUps) | SWM (2 SignUps, 1 Ftd, $150.00) | WIZ (90 SignUps, 5 Ftd, $750.00)"
     },
     {
-      "advertiser": "Pulsz",
-      "brand": "pulsz",
-      "signups": 70,
-      "ftd": 6,
-      "revenue": 1200.0,
-      "budget": 0.0,
-      "profit": 1200.0,
-      "media_partners": "WIZ (70 SignUps, 6 Ftd, $1200.00)"
-    },
-    {
       "advertiser": "Spree",
       "brand": "spree",
-      "signups": 42,
+      "signups": 44,
       "ftd": 3,
       "revenue": 450.0,
       "budget": 0.0,
       "profit": 450.0,
-      "media_partners": "ADM (1 SignUps) | AWM (3 SignUps) | CEA (1 SignUps) | FTD (7 SignUps) | LGL (2 SignUps) | SAF (14 SignUps, 1 Ftd, $150.00) | WIZ (14 SignUps, 2 Ftd, $300.00)"
+      "media_partners": "ADM (1 SignUps) | AWM (3 SignUps) | CEA (1 SignUps) | CHA (2 SignUps) | FTD (7 SignUps) | LGL (2 SignUps) | SAF (14 SignUps, 1 Ftd, $150.00) | WIZ (14 SignUps, 2 Ftd, $300.00)"
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 629,
-    "ftd": 38,
-    "revenue": 6160.0,
-    "budget": 1147.0,
-    "profit": 5013.0
+    "signups": 610,
+    "ftd": 39,
+    "revenue": 6360.0,
+    "budget": 1140.0,
+    "profit": 5220.0
   },
   "inactive_partners": [
     "FXM",
