@@ -28,8 +28,8 @@
     },
     "signups": {
       "kpi": 1000,
-      "mtd": 610,
-      "rr": 610
+      "mtd": 640,
+      "rr": 640
     },
     "cpr": {
       "kpi": 200,
@@ -39,7 +39,7 @@
     "cpa": {
       "kpi": 250,
       "mtd": 39,
-      "rr": 38
+      "rr": 39
     },
     "revenue": 6360.0,
     "budget": 1140.0,
@@ -162,7 +162,7 @@
       "label": "Dec 30",
       "period": "28-30",
       "leads": 0,
-      "signups": 46,
+      "signups": 77,
       "cpr": 0.45,
       "users": 4,
       "rev": 650,
@@ -173,7 +173,7 @@
       "label": "Dec 31",
       "period": "31",
       "leads": 0,
-      "signups": 12,
+      "signups": 11,
       "cpr": 0.0,
       "users": 1,
       "rev": 200,
@@ -200,8 +200,8 @@
       "name": "CSH",
       "cplMtd": 0,
       "cplRr": 0,
-      "sigMtd": 99,
-      "sigRr": 99,
+      "sigMtd": 124,
+      "sigRr": 124,
       "cprMtd": 0,
       "cprRr": 0,
       "cpaMtd": 4,
@@ -422,6 +422,21 @@
       "status": "working-well"
     },
     {
+      "name": "WDG",
+      "cplMtd": 0,
+      "cplRr": 0,
+      "sigMtd": 5,
+      "sigRr": 5,
+      "cprMtd": 0,
+      "cprRr": 0,
+      "cpaMtd": 1,
+      "cpaRr": 1,
+      "rev": 200.0,
+      "budget": 0,
+      "profit": 200.0,
+      "status": "working-well"
+    },
+    {
       "name": "BBA",
       "cplMtd": 0,
       "cplRr": 0,
@@ -587,21 +602,6 @@
       "status": "working-well"
     },
     {
-      "name": "WDG",
-      "cplMtd": 0,
-      "cplRr": 0,
-      "sigMtd": 0,
-      "sigRr": 0,
-      "cprMtd": 0,
-      "cprRr": 0,
-      "cpaMtd": 1,
-      "cpaRr": 1,
-      "rev": 200.0,
-      "budget": 0,
-      "profit": 200.0,
-      "status": "working-well"
-    },
-    {
       "name": "Unknown",
       "cplMtd": 0,
       "cplRr": 0,
@@ -721,12 +721,12 @@
     {
       "advertiser": "BASHER AGENCY",
       "brand": "LavishLuck Sweepstakes Casino",
-      "signups": 24,
+      "signups": 49,
       "ftd": 0,
       "revenue": 0.0,
       "budget": 0.0,
       "profit": 0.0,
-      "media_partners": "CSH (24 SignUps)"
+      "media_partners": "CSH (49 SignUps)"
     },
     {
       "advertiser": "BASHER AGENCY",
@@ -980,7 +980,7 @@
     },
     {
       "advertiser": "GAMETIME DIGITAL",
-      "brand": " The Boss",
+      "brand": " 【entity-The Boss¦canonical_name=The Boss】",
       "signups": 28,
       "ftd": 1,
       "revenue": 0.0,
@@ -1081,7 +1081,7 @@
     {
       "advertiser": "Pulsz",
       "brand": "pulsz",
-      "signups": 51,
+      "signups": 56,
       "ftd": 6,
       "revenue": 1200.0,
       "budget": 0.0,
@@ -1120,7 +1120,7 @@
     }
   ],
   "advertisers_brands_totals": {
-    "signups": 610,
+    "signups": 640,
     "ftd": 39,
     "revenue": 6360.0,
     "budget": 1140.0,
